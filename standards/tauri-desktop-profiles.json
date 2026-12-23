@@ -1,0 +1,64 @@
+{
+  "contract": "ait.desktop.shell",
+  "revision": 1,
+  "status": "adopted",
+  "standards_version": "0.3.0",
+  "regions": [
+    "title",
+    "commands",
+    "navigation",
+    "workspace",
+    "inspector",
+    "status"
+  ],
+  "profiles": {
+    "operator": {
+      "menus": [
+        "file",
+        "edit",
+        "view",
+        "help"
+      ],
+      "navigation": "collapsible",
+      "inspector": "collapsible",
+      "commands": [
+        "navigate",
+        "edit",
+        "save",
+        "open-display",
+        "settings"
+      ],
+      "window": [
+        "drag",
+        "minimize",
+        "toggle-maximize",
+        "close"
+      ]
+    },
+    "display": {
+      "menus": [],
+      "navigation": "absent",
+      "inspector": "absent",
+      "commands": [
+        "page",
+        "fullscreen"
+      ],
+      "window": [
+        "drag",
+        "minimize",
+        "toggle-maximize",
+        "close"
+      ]
+    }
+  },
+  "evidence": [
+    "menus",
+    "window-controls",
+    "two-panes",
+    "narrow",
+    "appearance",
+    "restart",
+    "read-only",
+    "cleanup"
+  ]
+}

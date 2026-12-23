@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "standards_version": "0.3.0",
+  "organization": "OpenAstronautics",
+  "applications": [
+    {
+      "id": "ait-pulse",
+      "name": "AIT Pulse",
+      "repo": "https://github.com/OpenAstronautics/ait-pulse",
+      "visibility": "public",
+      "license": "Apache-2.0",
+      "level": "L2",
+      "exception": null,
+      "roles": [
+        "control",
+        "server-manager",
+        "board"
+      ],
+      "stack": [
+        "React",
+        "Vite",
+        "Tauri 2",
+        "Rust",
+        "Python",
+        "SQLite",
+        "WebView2"
+      ],
+      "target_os": [
+        "Windows 10/11 x64"
+      ],
+      "web_status": "OBSERVED",
+      "desktop_status": "PLANNED",
+      "release_status": "PLANNED",
+      "version": "0.4.2",
+      "observed_ref": null,
+      "release_url": null,
+      "qualification_status": "NOT_RUN",
+      "checked_at": "2026-12-24",
+      "notes": "Initial public baseline pending P3/P5 verification and release publication."
+    },
+    {
+      "id": "ait-toolbox",
+      "name": "AIT Toolbox",
+      "repo": "https://github.com/OpenAstronautics/ait-toolbox",
+      "visibility": "public",
+      "license": "Apache-2.0",
+      "level": "L1",
+      "exception": null,
+      "roles": [
+        "launcher"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tauri 2",
+        "Rust",
+        "WebView2"
+      ],
+      "target_os": [
+        "Windows 10/11 x64"
+      ],
+      "web_status": "NOT_APPLICABLE",
+      "desktop_status": "PLANNED",
+      "release_status": "PLANNED",
+      "version": "0.1.0",
+      "observed_ref": null,
+      "release_url": null,
+      "qualification_status": "NOT_RUN",
+      "checked_at": "2026-12-24",
+      "notes": "Initial public baseline pending P4/P5 verification and release publication."
+    }
+  ]
+}

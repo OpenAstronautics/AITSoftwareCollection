@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="icon-title">
+  <title id="icon-title">AIT Software Collection</title>
+  <rect x="1.8" y="1.8" width="60.4" height="60.4" rx="11.3" fill="#101923" stroke="#40708C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 13 53 H 22 M 27.5 53 H 36.5 M 42 53 H 51" fill="none" stroke="#6BD9EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 11 38 L 18 22 H 22 L 29 38 H 24.8 L 23.4 34.5 H 16.6 L 15.2 38 Z M 17.9 31.4 H 22.1 L 20 25.9 Z" fill="#F2F7FF"/>
+  <rect x="33" y="22" width="4" height="16" rx="0.7" fill="#F2F7FF"/>
+  <path d="M 40 22 H 53 V 25.6 H 48.5 V 38 H 44.5 V 25.6 H 40 Z" fill="#F2F7FF"/>
+</svg>

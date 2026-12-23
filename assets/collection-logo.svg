@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title">
+  <title id="title">AIT Software Collection</title>
+  <rect x="2" y="2" width="140" height="140" rx="28" fill="#101923" stroke="#32475b" stroke-width="2"/>
+  <path d="M22 83 38 48h10l16 35H53l-4-9H36l-4 9Zm17-17h7l-3.5-9ZM71 48h10v35H71Zm17 0h34v9h-12v26h-10V57H88Z" fill="#f2f7ff"/>
+  <path d="M26 101h21m8 0h30m8 0h25" fill="none" stroke="#6bd9ee" stroke-width="4" stroke-linecap="round"/>
+</svg>
