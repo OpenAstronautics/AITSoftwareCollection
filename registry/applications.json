@@ -28,15 +28,15 @@
       "target_os": [
         "Windows 10/11 x64"
       ],
-      "web_status": "OBSERVED",
-      "desktop_status": "PLANNED",
-      "release_status": "PLANNED",
+      "web_status": "PASS",
+      "desktop_status": "PASS",
+      "release_status": "PASS",
       "version": "0.4.2",
-      "observed_ref": null,
-      "release_url": null,
-      "qualification_status": "NOT_RUN",
+      "observed_ref": "6a61a0143249a430cfec2c25d7c220648720964c",
+      "release_url": "https://github.com/OpenAstronautics/ait-pulse/releases/tag/v0.4.2",
+      "qualification_status": "PARTIAL",
       "checked_at": "2026-12-24",
-      "notes": "Initial public baseline pending P3/P5 verification and release publication."
+      "notes": "Source build, exchange/Rust/fixtures/network-concurrency tests, and isolated 3-role user-session builds verified on Windows x64. SCM service registration and code signing remain separate environment qualifications."
     },
     {
       "id": "ait-toolbox",
@@ -61,14 +61,14 @@
         "Windows 10/11 x64"
       ],
       "web_status": "NOT_APPLICABLE",
-      "desktop_status": "PLANNED",
-      "release_status": "PLANNED",
+      "desktop_status": "PASS",
+      "release_status": "PASS",
       "version": "0.1.0",
-      "observed_ref": null,
-      "release_url": null,
-      "qualification_status": "NOT_RUN",
+      "observed_ref": "ca533ca19e78791e21f5088d56833f63341c4b5a",
+      "release_url": "https://github.com/OpenAstronautics/ait-toolbox/releases/tag/v0.1.0",
+      "qualification_status": "PARTIAL",
       "checked_at": "2026-12-24",
-      "notes": "Initial public baseline pending P4/P5 verification and release publication."
+      "notes": "Single Pulse product group (3 GUI roles), isolated public catalog storage, shared package provisioning, frontend/Rust workspace tests, release build, and live preflight verified on Windows x64. Code signing remains open."
     }
   ]
 }
