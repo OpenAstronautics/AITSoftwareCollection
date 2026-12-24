@@ -31,12 +31,12 @@
       "web_status": "PASS",
       "desktop_status": "PASS",
       "release_status": "PASS",
-      "version": "0.4.2",
-      "observed_ref": "6a61a0143249a430cfec2c25d7c220648720964c",
-      "release_url": "https://github.com/OpenAstronautics/ait-pulse/releases/tag/v0.4.2",
+      "version": "0.4.3",
+      "observed_ref": "28e80614d6b3bb42a50a300f4770dfa4fd4a30a2",
+      "release_url": "https://github.com/OpenAstronautics/ait-pulse/releases/tag/v0.4.3",
       "qualification_status": "PARTIAL",
       "checked_at": "2026-12-24",
-      "notes": "Source build, exchange/Rust/fixtures/network-concurrency tests, and isolated 3-role user-session builds verified on Windows x64. SCM service registration and code signing remain separate environment qualifications."
+      "notes": "Verbatim official Apache-2.0 LICENSE, v0.1.1 shared library pins, online bootstrap, bundle, exchange tests (5/5), and Rust host tests verified. SCM service registration and code signing remain separate environment qualifications."
     },
     {
       "id": "ait-toolbox",
@@ -63,12 +63,12 @@
       "web_status": "NOT_APPLICABLE",
       "desktop_status": "PASS",
       "release_status": "PASS",
-      "version": "0.1.0",
-      "observed_ref": "ca533ca19e78791e21f5088d56833f63341c4b5a",
-      "release_url": "https://github.com/OpenAstronautics/ait-toolbox/releases/tag/v0.1.0",
+      "version": "0.1.1",
+      "observed_ref": "cf89e81f03e16578aa0bfdd0733486d56e3997ab",
+      "release_url": "https://github.com/OpenAstronautics/ait-toolbox/releases/tag/v0.1.1",
       "qualification_status": "PARTIAL",
       "checked_at": "2026-12-24",
-      "notes": "Single Pulse product group (3 GUI roles), isolated public catalog storage, shared package provisioning, frontend/Rust workspace tests, release build, and live preflight verified on Windows x64. Code signing remains open."
+      "notes": "Verbatim official Apache-2.0 LICENSE, v0.1.1 shared UI/SDK/Host pins, online provision-shared download, web tests (3/3) + build, and Rust workspace tests (36/36) verified. Code signing remains open."
     }
   ]
 }
